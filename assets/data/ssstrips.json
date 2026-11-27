@@ -109,33 +109,6 @@
     },
     {
         "datum":  "2000-01-01",
-        "TITEL":  "En het spookschip",
-        "SOORT":  "4H",
-        "Scenarist":  "Chaulet Georges",
-        "Tekenaar":  "Craenhals François",
-        "NUMMER":  null,
-        "Uitgever":  "Casterman"
-    },
-    {
-        "datum":  "2000-01-01",
-        "TITEL":  "En de koeroekoe",
-        "SOORT":  "4H",
-        "Scenarist":  "Chaulet Georges",
-        "Tekenaar":  "Craenhals François",
-        "NUMMER":  null,
-        "Uitgever":  "Casterman"
-    },
-    {
-        "datum":  "2000-01-01",
-        "TITEL":  "En de meesterspion",
-        "SOORT":  "4H",
-        "Scenarist":  "Chaulet Georges",
-        "Tekenaar":  "Craenhals François",
-        "NUMMER":  null,
-        "Uitgever":  "Casterman"
-    },
-    {
-        "datum":  "2000-01-01",
         "TITEL":  "En de nachtelijke bezoeker",
         "SOORT":  "4H",
         "Scenarist":  "Chaulet Georges",
@@ -145,7 +118,16 @@
     },
     {
         "datum":  "2000-01-01",
-        "TITEL":  "En het rampenkasteel",
+        "TITEL":  "En het spookschip",
+        "SOORT":  "4H",
+        "Scenarist":  "Chaulet Georges",
+        "Tekenaar":  "Craenhals François",
+        "NUMMER":  null,
+        "Uitgever":  "Casterman"
+    },
+    {
+        "datum":  "2000-01-01",
+        "TITEL":  "En de godin van de zeeën",
         "SOORT":  "4H",
         "Scenarist":  "Chaulet Georges",
         "Tekenaar":  "Craenhals François",
@@ -163,7 +145,25 @@
     },
     {
         "datum":  "2000-01-01",
+        "TITEL":  "En de meesterspion",
+        "SOORT":  "4H",
+        "Scenarist":  "Chaulet Georges",
+        "Tekenaar":  "Craenhals François",
+        "NUMMER":  null,
+        "Uitgever":  "Casterman"
+    },
+    {
+        "datum":  "2000-01-01",
         "TITEL":  "En de tovenaar",
+        "SOORT":  "4H",
+        "Scenarist":  "Chaulet Georges",
+        "Tekenaar":  "Craenhals François",
+        "NUMMER":  null,
+        "Uitgever":  "Casterman"
+    },
+    {
+        "datum":  "2000-01-01",
+        "TITEL":  "En de Heilige koe",
         "SOORT":  "4H",
         "Scenarist":  "Chaulet Georges",
         "Tekenaar":  "Craenhals François",
@@ -190,16 +190,7 @@
     },
     {
         "datum":  "2000-01-01",
-        "TITEL":  "En de godin van de zeeën",
-        "SOORT":  "4H",
-        "Scenarist":  "Chaulet Georges",
-        "Tekenaar":  "Craenhals François",
-        "NUMMER":  null,
-        "Uitgever":  "Casterman"
-    },
-    {
-        "datum":  "2000-01-01",
-        "TITEL":  "En de Heilige koe",
+        "TITEL":  "En de goudkoorts",
         "SOORT":  "4H",
         "Scenarist":  "Chaulet Georges",
         "Tekenaar":  "Craenhals François",
@@ -217,12 +208,30 @@
     },
     {
         "datum":  "2000-01-01",
-        "TITEL":  "En de goudkoorts",
+        "TITEL":  "En de koeroekoe",
         "SOORT":  "4H",
         "Scenarist":  "Chaulet Georges",
         "Tekenaar":  "Craenhals François",
         "NUMMER":  null,
         "Uitgever":  "Casterman"
+    },
+    {
+        "datum":  "2000-01-01",
+        "TITEL":  "En het rampenkasteel",
+        "SOORT":  "4H",
+        "Scenarist":  "Chaulet Georges",
+        "Tekenaar":  "Craenhals François",
+        "NUMMER":  null,
+        "Uitgever":  "Casterman"
+    },
+    {
+        "datum":  "2023-11-27",
+        "TITEL":  "En zijn vrienden",
+        "SOORT":  "A",
+        "Scenarist":  "Goscinny René",
+        "Tekenaar":  "Uderzo Albert",
+        "NUMMER":  null,
+        "Uitgever":  "Dargaud"
     },
     {
         "datum":  "2000-01-01",
@@ -235,15 +244,6 @@
     },
     {
         "datum":  "2023-11-27",
-        "TITEL":  "En zijn vrienden",
-        "SOORT":  "A",
-        "Scenarist":  "Goscinny René",
-        "Tekenaar":  "Uderzo Albert",
-        "NUMMER":  null,
-        "Uitgever":  "Dargaud"
-    },
-    {
-        "datum":  "2023-11-27",
         "TITEL":  "De diepe kloof-",
         "SOORT":  "A",
         "Scenarist":  "Goscinny René",
@@ -252,8 +252,8 @@
         "Uitgever":  "Dargaud"
     },
     {
-        "datum":  "2007-12-13",
-        "TITEL":  "Uderzo in beeld gebracht door zijn vrienden",
+        "datum":  "2007-05-26",
+        "TITEL":  "Asterix en zijn vrienden",
         "SOORT":  "A",
         "Scenarist":  "Uderzo Albert",
         "Tekenaar":  "Uderzo Albert",
@@ -261,8 +261,8 @@
         "Uitgever":  "Les éditions Albert René"
     },
     {
-        "datum":  "2007-05-26",
-        "TITEL":  "Asterix en zijn vrienden",
+        "datum":  "2007-12-13",
+        "TITEL":  "Uderzo in beeld gebracht door zijn vrienden",
         "SOORT":  "A",
         "Scenarist":  "Uderzo Albert",
         "Tekenaar":  "Uderzo Albert",
@@ -441,15 +441,6 @@
         "Uitgever":  "Les éditions Albert René"
     },
     {
-        "datum":  "2023-11-27",
-        "TITEL":  "The normans",
-        "SOORT":  "A",
-        "Scenarist":  "Goscinny René",
-        "Tekenaar":  "Uderzo Albert",
-        "NUMMER":  20,
-        "Uitgever":  "Dargaud"
-    },
-    {
         "datum":  "2001-03-06",
         "TITEL":  "Op Corsica",
         "SOORT":  "A",
@@ -457,6 +448,15 @@
         "Tekenaar":  "Uderzo Albert",
         "NUMMER":  20,
         "Uitgever":  "Hachette"
+    },
+    {
+        "datum":  "2023-11-27",
+        "TITEL":  "The normans",
+        "SOORT":  "A",
+        "Scenarist":  "Goscinny René",
+        "Tekenaar":  "Uderzo Albert",
+        "NUMMER":  20,
+        "Uitgever":  "Dargaud"
     },
     {
         "datum":  "2007-12-13",
@@ -726,6 +726,15 @@
         "Scenarist":  "Marini",
         "Tekenaar":  "Marini",
         "NUMMER":  8,
+        "Uitgever":  "Dargaud"
+    },
+    {
+        "datum":  "2026-11-27",
+        "TITEL":  "IX",
+        "SOORT":  "ADR",
+        "Scenarist":  "Marini",
+        "Tekenaar":  "Marini",
+        "NUMMER":  9,
         "Uitgever":  "Dargaud"
     },
     {
@@ -1261,7 +1270,7 @@
     },
     {
         "datum":  "2001-02-04",
-        "TITEL":  "De witte ster (deel 1)",
+        "TITEL":  "De witte ster (deel 2)",
         "SOORT":  "AQ",
         "Scenarist":  "Cailletau Thierry",
         "Tekenaar":  "Tota Ciro",
@@ -1270,7 +1279,7 @@
     },
     {
         "datum":  "2001-02-04",
-        "TITEL":  "De witte ster (deel 2)",
+        "TITEL":  "De witte ster (deel 1)",
         "SOORT":  "AQ",
         "Scenarist":  "Cailletau Thierry",
         "Tekenaar":  "Tota Ciro",
@@ -1459,21 +1468,21 @@
     },
     {
         "datum":  "2000-01-01",
-        "TITEL":  "De zevende poort",
-        "SOORT":  "AR",
-        "Scenarist":  "Weyland Michel",
-        "Tekenaar":  "Weyland Michel",
-        "NUMMER":  3,
-        "Uitgever":  "Le Lombard"
-    },
-    {
-        "datum":  "2000-01-01",
         "TITEL":  "De zevende poort\u0027",
         "SOORT":  "AR",
         "Scenarist":  "Weyland Michel",
         "Tekenaar":  "Weyland Michel",
         "NUMMER":  3,
         "Uitgever":  "Dupuis"
+    },
+    {
+        "datum":  "2000-01-01",
+        "TITEL":  "De zevende poort",
+        "SOORT":  "AR",
+        "Scenarist":  "Weyland Michel",
+        "Tekenaar":  "Weyland Michel",
+        "NUMMER":  3,
+        "Uitgever":  "Le Lombard"
     },
     {
         "datum":  "2000-01-01",
@@ -2836,7 +2845,7 @@
     },
     {
         "datum":  "2000-01-01",
-        "TITEL":  "Gisteren en vandaag",
+        "TITEL":  "De val met de 100,000 spiesen",
         "SOORT":  "BP",
         "Scenarist":  "Greg",
         "Tekenaar":  "Dany",
@@ -2845,7 +2854,7 @@
     },
     {
         "datum":  "2000-01-01",
-        "TITEL":  "De val met de 100,000 spiesen",
+        "TITEL":  "Gisteren en vandaag",
         "SOORT":  "BP",
         "Scenarist":  "Greg",
         "Tekenaar":  "Dany",
@@ -7353,11 +7362,38 @@
         "Uitgever":  "Daedalus"
     },
     {
+        "datum":  "2026-11-27",
+        "TITEL":  "De compagnie van het witte kruis",
+        "SOORT":  "IMP",
+        "Scenarist":  "Jarry",
+        "Tekenaar":  "Ruiz",
+        "NUMMER":  3,
+        "Uitgever":  "Daedalus"
+    },
+    {
+        "datum":  "2026-11-27",
+        "TITEL":  "De compagnie van de gevilden",
+        "SOORT":  "IMP",
+        "Scenarist":  "Jarry",
+        "Tekenaar":  "Ruiz",
+        "NUMMER":  4,
+        "Uitgever":  "Daedalus"
+    },
+    {
         "datum":  "2013-08-01",
         "TITEL":  "Football connection (irs team)",
         "SOORT":  "IR",
         "Scenarist":  "Desberg",
         "Tekenaar":  "Vrancken",
+        "NUMMER":  null,
+        "Uitgever":  "Le Lombard"
+    },
+    {
+        "datum":  "2014-07-13",
+        "TITEL":  "GOAL Business(irs team)",
+        "SOORT":  "IR",
+        "Scenarist":  "Desberg",
+        "Tekenaar":  "Koller",
         "NUMMER":  null,
         "Uitgever":  "Le Lombard"
     },
@@ -7373,15 +7409,6 @@
     {
         "datum":  "2014-07-13",
         "TITEL":  "Het laatste schot(irs team)",
-        "SOORT":  "IR",
-        "Scenarist":  "Desberg",
-        "Tekenaar":  "Koller",
-        "NUMMER":  null,
-        "Uitgever":  "Le Lombard"
-    },
-    {
-        "datum":  "2014-07-13",
-        "TITEL":  "GOAL Business(irs team)",
         "SOORT":  "IR",
         "Scenarist":  "Desberg",
         "Tekenaar":  "Koller",
@@ -7443,20 +7470,20 @@
         "Uitgever":  "Le Lombard"
     },
     {
-        "datum":  "2011-08-13",
-        "TITEL":  "Alll Watcher : Het financiele zwarte gat",
-        "SOORT":  "IR",
-        "Scenarist":  "Desberg",
-        "Tekenaar":  "Bourgne",
-        "NUMMER":  7,
-        "Uitgever":  "Le Lombard"
-    },
-    {
         "datum":  "2006-01-01",
         "TITEL":  "Corporate America",
         "SOORT":  "IR",
         "Scenarist":  "Desberg",
         "Tekenaar":  "Vrancken",
+        "NUMMER":  7,
+        "Uitgever":  "Le Lombard"
+    },
+    {
+        "datum":  "2011-08-13",
+        "TITEL":  "Alll Watcher : Het financiele zwarte gat",
+        "SOORT":  "IR",
+        "Scenarist":  "Desberg",
+        "Tekenaar":  "Bourgne",
         "NUMMER":  7,
         "Uitgever":  "Le Lombard"
     },
@@ -7488,15 +7515,6 @@
         "Uitgever":  "Le Lombard"
     },
     {
-        "datum":  "2009-08-20",
-        "TITEL":  "Gloria",
-        "SOORT":  "IR",
-        "Scenarist":  "Desberg",
-        "Tekenaar":  "Vrancken",
-        "NUMMER":  11,
-        "Uitgever":  "Le Lombard"
-    },
-    {
         "datum":  "2009-12-01",
         "TITEL":  "All Watcher : Antonia",
         "SOORT":  "IR",
@@ -7506,8 +7524,17 @@
         "Uitgever":  "Le Lombard"
     },
     {
-        "datum":  "2010-10-01",
-        "TITEL":  "In de naam van de president",
+        "datum":  "2009-08-20",
+        "TITEL":  "Gloria",
+        "SOORT":  "IR",
+        "Scenarist":  "Desberg",
+        "Tekenaar":  "Vrancken",
+        "NUMMER":  11,
+        "Uitgever":  "Le Lombard"
+    },
+    {
+        "datum":  "2010-07-01",
+        "TITEL":  "All Watcher : Petra",
         "SOORT":  "IR",
         "Scenarist":  "Desberg",
         "Tekenaar":  "Queirex",
@@ -7515,8 +7542,8 @@
         "Uitgever":  "Le Lombard"
     },
     {
-        "datum":  "2010-07-01",
-        "TITEL":  "All Watcher : Petra",
+        "datum":  "2010-10-01",
+        "TITEL":  "In de naam van de president",
         "SOORT":  "IR",
         "Scenarist":  "Desberg",
         "Tekenaar":  "Queirex",
@@ -7542,15 +7569,6 @@
         "Uitgever":  "Le Lombard"
     },
     {
-        "datum":  "2010-10-01",
-        "TITEL":  "Alll Watcher : De macparnellsspiraal",
-        "SOORT":  "IR",
-        "Scenarist":  "Desberg",
-        "Tekenaar":  "Queirex",
-        "NUMMER":  14,
-        "Uitgever":  "Le Lombard"
-    },
-    {
         "datum":  "2012-07-01",
         "TITEL":  "De overlevenden van Nanking",
         "SOORT":  "IR",
@@ -7560,12 +7578,12 @@
         "Uitgever":  "Le Lombard"
     },
     {
-        "datum":  "2014-12-19",
-        "TITEL":  "De meerwaarde van de dood",
+        "datum":  "2010-10-01",
+        "TITEL":  "Alll Watcher : De macparnellsspiraal",
         "SOORT":  "IR",
         "Scenarist":  "Desberg",
-        "Tekenaar":  "Vrancken",
-        "NUMMER":  15,
+        "Tekenaar":  "Queirex",
+        "NUMMER":  14,
         "Uitgever":  "Le Lombard"
     },
     {
@@ -7574,6 +7592,15 @@
         "SOORT":  "IR",
         "Scenarist":  "Desberg",
         "Tekenaar":  "Bourgne",
+        "NUMMER":  15,
+        "Uitgever":  "Le Lombard"
+    },
+    {
+        "datum":  "2014-12-19",
+        "TITEL":  "De meerwaarde van de dood",
+        "SOORT":  "IR",
+        "Scenarist":  "Desberg",
+        "Tekenaar":  "Vrancken",
         "NUMMER":  15,
         "Uitgever":  "Le Lombard"
     },
@@ -7678,7 +7705,7 @@
     },
     {
         "datum":  "2000-01-01",
-        "TITEL":  "De verborgen kroon (fam)",
+        "TITEL":  "het schatteneiland (fam)",
         "SOORT":  "J",
         "Scenarist":  "De Rop Edward",
         "Tekenaar":  "De Rop Edward",
@@ -7687,7 +7714,7 @@
     },
     {
         "datum":  "2000-01-01",
-        "TITEL":  "het schatteneiland (fam)",
+        "TITEL":  "De verborgen kroon (fam)",
         "SOORT":  "J",
         "Scenarist":  "De Rop Edward",
         "Tekenaar":  "De Rop Edward",
@@ -7894,15 +7921,6 @@
     },
     {
         "datum":  "2000-01-01",
-        "TITEL":  "De appelvreters",
-        "SOORT":  "JO",
-        "Scenarist":  "Nys Jef",
-        "Tekenaar":  "Nys Jef",
-        "NUMMER":  null,
-        "Uitgever":  "Het Volk"
-    },
-    {
-        "datum":  "2000-01-01",
         "TITEL":  "Herrie op de kermis-De gevaarvolle reis",
         "SOORT":  "JO",
         "Scenarist":  "Nys Jef",
@@ -7931,6 +7949,15 @@
     {
         "datum":  "2000-01-01",
         "TITEL":  "De luchtfietsers-Leve Kabouterland",
+        "SOORT":  "JO",
+        "Scenarist":  "Nys Jef",
+        "Tekenaar":  "Nys Jef",
+        "NUMMER":  null,
+        "Uitgever":  "Het Volk"
+    },
+    {
+        "datum":  "2000-01-01",
+        "TITEL":  "De appelvreters",
         "SOORT":  "JO",
         "Scenarist":  "Nys Jef",
         "Tekenaar":  "Nys Jef",
@@ -8551,15 +8578,6 @@
     },
     {
         "datum":  "2000-01-01",
-        "TITEL":  "De schat van Scharlaken Rackham",
-        "SOORT":  "K",
-        "Scenarist":  "Hergé",
-        "Tekenaar":  "Hergé",
-        "NUMMER":  null,
-        "Uitgever":  "Casterman"
-    },
-    {
-        "datum":  "2000-01-01",
         "TITEL":  "De sigaren van de farao",
         "SOORT":  "K",
         "Scenarist":  "Hergé",
@@ -8570,6 +8588,15 @@
     {
         "datum":  "2000-01-01",
         "TITEL":  "Raket naar de maan",
+        "SOORT":  "K",
+        "Scenarist":  "Hergé",
+        "Tekenaar":  "Hergé",
+        "NUMMER":  null,
+        "Uitgever":  "Casterman"
+    },
+    {
+        "datum":  "2000-01-01",
+        "TITEL":  "De schat van Scharlaken Rackham",
         "SOORT":  "K",
         "Scenarist":  "Hergé",
         "Tekenaar":  "Hergé",
@@ -9828,15 +9855,6 @@
         "Uitgever":  "Arboris"
     },
     {
-        "datum":  "2013-11-01",
-        "TITEL":  "Kop of munt (KZ specials 2)",
-        "SOORT":  "KZ",
-        "Scenarist":  "Froideval François",
-        "Tekenaar":  "Angleraud",
-        "NUMMER":  null,
-        "Uitgever":  "Arboris"
-    },
-    {
         "datum":  "2002-12-25",
         "TITEL":  "Ghorghor Bey (KZ specials 1)",
         "SOORT":  "KZ",
@@ -9848,6 +9866,15 @@
     {
         "datum":  "2019-05-11",
         "TITEL":  "Parsifal (KZ specials 3)",
+        "SOORT":  "KZ",
+        "Scenarist":  "Froideval François",
+        "Tekenaar":  "Angleraud",
+        "NUMMER":  null,
+        "Uitgever":  "Arboris"
+    },
+    {
+        "datum":  "2013-11-01",
+        "TITEL":  "Kop of munt (KZ specials 2)",
         "SOORT":  "KZ",
         "Scenarist":  "Froideval François",
         "Tekenaar":  "Angleraud",
@@ -10044,6 +10071,15 @@
         "Uitgever":  "Arboris"
     },
     {
+        "datum":  "2026-11-27",
+        "TITEL":  "Sic transit gloria mundi",
+        "SOORT":  "KZ",
+        "Scenarist":  "Froideval François",
+        "Tekenaar":  "Angleraud",
+        "NUMMER":  21,
+        "Uitgever":  "Arboris"
+    },
+    {
         "datum":  "2000-01-01",
         "TITEL":  "Alles is een vrouwengeschiedenis\u0027",
         "SOORT":  "L",
@@ -10144,6 +10180,15 @@
     },
     {
         "datum":  "2000-01-01",
+        "TITEL":  "Lange Wapper en het magisch vierkant",
+        "SOORT":  "LA",
+        "Scenarist":  "Camarasa R. Folch y",
+        "Tekenaar":  "Madorell J.M.",
+        "NUMMER":  null,
+        "Uitgever":  "Het Volk"
+    },
+    {
+        "datum":  "2000-01-01",
         "TITEL":  "Lange Wapper aan de Noordpool",
         "SOORT":  "LA",
         "Scenarist":  "Camarasa R. Folch y",
@@ -10154,15 +10199,6 @@
     {
         "datum":  "2000-01-01",
         "TITEL":  "De daverende avonturen van Lange Wapper",
-        "SOORT":  "LA",
-        "Scenarist":  "Camarasa R. Folch y",
-        "Tekenaar":  "Madorell J.M.",
-        "NUMMER":  null,
-        "Uitgever":  "Het Volk"
-    },
-    {
-        "datum":  "2000-01-01",
-        "TITEL":  "Lange Wapper en het magisch vierkant",
         "SOORT":  "LA",
         "Scenarist":  "Camarasa R. Folch y",
         "Tekenaar":  "Madorell J.M.",
@@ -10314,8 +10350,17 @@
         "Uitgever":  "Dargaud"
     },
     {
-        "datum":  "2007-11-30",
-        "TITEL":  "Apachen",
+        "datum":  "2000-01-01",
+        "TITEL":  "De genadeloze achtervolging",
+        "SOORT":  "LB",
+        "Scenarist":  "Corteggiani François",
+        "Tekenaar":  "Wilson Colin",
+        "NUMMER":  null,
+        "Uitgever":  "Novedi"
+    },
+    {
+        "datum":  "2012-07-01",
+        "TITEL":  "Gettysburg",
         "SOORT":  "LB",
         "Scenarist":  "Corteggiani François",
         "Tekenaar":  "Blanc-Dumont Michel",
@@ -10332,22 +10377,13 @@
         "Uitgever":  "Dargaud"
     },
     {
-        "datum":  "2012-07-01",
-        "TITEL":  "Gettysburg",
+        "datum":  "2007-11-30",
+        "TITEL":  "Apachen",
         "SOORT":  "LB",
         "Scenarist":  "Corteggiani François",
         "Tekenaar":  "Blanc-Dumont Michel",
         "NUMMER":  null,
         "Uitgever":  "Dargaud"
-    },
-    {
-        "datum":  "2000-01-01",
-        "TITEL":  "De genadeloze achtervolging",
-        "SOORT":  "LB",
-        "Scenarist":  "Corteggiani François",
-        "Tekenaar":  "Wilson Colin",
-        "NUMMER":  null,
-        "Uitgever":  "Novedi"
     },
     {
         "datum":  "2001-10-03",
@@ -10396,21 +10432,21 @@
     },
     {
         "datum":  "2000-01-01",
-        "TITEL":  "Geronimo de Apache",
-        "SOORT":  "LB",
-        "Scenarist":  "Charlier Jean-Michel",
-        "Tekenaar":  "Giraud Jean",
-        "NUMMER":  24,
-        "Uitgever":  "Dargaud"
-    },
-    {
-        "datum":  "2000-01-01",
         "TITEL":  "De laatste kaart",
         "SOORT":  "LB",
         "Scenarist":  "Charlier Jean-Michel",
         "Tekenaar":  "Giraud Jean",
         "NUMMER":  24,
         "Uitgever":  "Novedi"
+    },
+    {
+        "datum":  "2000-01-01",
+        "TITEL":  "Geronimo de Apache",
+        "SOORT":  "LB",
+        "Scenarist":  "Charlier Jean-Michel",
+        "Tekenaar":  "Giraud Jean",
+        "NUMMER":  24,
+        "Uitgever":  "Dargaud"
     },
     {
         "datum":  "2000-01-01",
@@ -10747,15 +10783,6 @@
     },
     {
         "datum":  "2000-01-01",
-        "TITEL":  "Kid Lucky",
-        "SOORT":  "LL",
-        "Scenarist":  "Leturgie J.",
-        "Tekenaar":  "Morris",
-        "NUMMER":  null,
-        "Uitgever":  "Lucky Productions"
-    },
-    {
-        "datum":  "2000-01-01",
         "TITEL":  "De Daltons op de bruiloft",
         "SOORT":  "LL",
         "Scenarist":  "Fauche X. - Leturgie J.",
@@ -10768,6 +10795,15 @@
         "TITEL":  "Belle Starr",
         "SOORT":  "LL",
         "Scenarist":  "Fauche X.",
+        "Tekenaar":  "Morris",
+        "NUMMER":  null,
+        "Uitgever":  "Lucky Productions"
+    },
+    {
+        "datum":  "2000-01-01",
+        "TITEL":  "Kid Lucky",
+        "SOORT":  "LL",
+        "Scenarist":  "Leturgie J.",
         "Tekenaar":  "Morris",
         "NUMMER":  null,
         "Uitgever":  "Lucky Productions"
@@ -10864,21 +10900,21 @@
     },
     {
         "datum":  "2000-01-01",
-        "TITEL":  "The Daily Star",
-        "SOORT":  "LL",
-        "Scenarist":  "Fauche X. - Leturgie J.",
-        "Tekenaar":  "Morris",
-        "NUMMER":  24,
-        "Uitgever":  "Dargaud"
-    },
-    {
-        "datum":  "2000-01-01",
         "TITEL":  "De Karavaan",
         "SOORT":  "LL",
         "Scenarist":  "Goscinny René",
         "Tekenaar":  "Morris",
         "NUMMER":  24,
         "Uitgever":  "Dupuis"
+    },
+    {
+        "datum":  "2000-01-01",
+        "TITEL":  "The Daily Star",
+        "SOORT":  "LL",
+        "Scenarist":  "Fauche X. - Leturgie J.",
+        "Tekenaar":  "Morris",
+        "NUMMER":  24,
+        "Uitgever":  "Dargaud"
     },
     {
         "datum":  "2000-01-01",
@@ -10891,21 +10927,21 @@
     },
     {
         "datum":  "2000-01-01",
-        "TITEL":  "Prikkeldraad in de Prairie",
-        "SOORT":  "LL",
-        "Scenarist":  "Fauche X. - Leturgie J.",
-        "Tekenaar":  "Morris",
-        "NUMMER":  29,
-        "Uitgever":  "Dargaud"
-    },
-    {
-        "datum":  "2000-01-01",
         "TITEL":  "De pony express",
         "SOORT":  "LL",
         "Scenarist":  "Goscinny René",
         "Tekenaar":  "Morris",
         "NUMMER":  29,
         "Uitgever":  "Dupuis"
+    },
+    {
+        "datum":  "2000-01-01",
+        "TITEL":  "Prikkeldraad in de Prairie",
+        "SOORT":  "LL",
+        "Scenarist":  "Fauche X. - Leturgie J.",
+        "Tekenaar":  "Morris",
+        "NUMMER":  29,
+        "Uitgever":  "Dargaud"
     },
     {
         "datum":  "2007-09-01",
@@ -12511,7 +12547,7 @@
     },
     {
         "datum":  "2000-01-01",
-        "TITEL":  "De kroon van Neptunus",
+        "TITEL":  "Moea papoea",
         "SOORT":  "N",
         "Scenarist":  "Marc Sleen",
         "Tekenaar":  "Marc Sleen",
@@ -12520,7 +12556,7 @@
     },
     {
         "datum":  "2000-01-01",
-        "TITEL":  "Moea papoea",
+        "TITEL":  "De kroon van Neptunus",
         "SOORT":  "N",
         "Scenarist":  "Marc Sleen",
         "Tekenaar":  "Marc Sleen",
@@ -13330,7 +13366,7 @@
     },
     {
         "datum":  "2000-01-01",
-        "TITEL":  "Alle zeilen bij",
+        "TITEL":  "Ieder op zijn beurt (2x)",
         "SOORT":  "QF",
         "Scenarist":  "Hergé",
         "Tekenaar":  "Hergé",
@@ -13339,7 +13375,7 @@
     },
     {
         "datum":  "2000-01-01",
-        "TITEL":  "Ieder op zijn beurt (2x)",
+        "TITEL":  "Alle zeilen bij",
         "SOORT":  "QF",
         "Scenarist":  "Hergé",
         "Tekenaar":  "Hergé",
@@ -13393,7 +13429,7 @@
     },
     {
         "datum":  "2000-01-01",
-        "TITEL":  "Het holle huis (fam)",
+        "TITEL":  "De hel van Solferino",
         "SOORT":  "RB",
         "Scenarist":  "Vandersteen Willy",
         "Tekenaar":  "Vandersteen Willy",
@@ -13402,7 +13438,7 @@
     },
     {
         "datum":  "2000-01-01",
-        "TITEL":  "De hel van Solferino",
+        "TITEL":  "Het holle huis (fam)",
         "SOORT":  "RB",
         "Scenarist":  "Vandersteen Willy",
         "Tekenaar":  "Vandersteen Willy",
@@ -14779,7 +14815,7 @@
     },
     {
         "datum":  "2000-01-01",
-        "TITEL":  "De toverstaf",
+        "TITEL":  "De toverstaf\u0027",
         "SOORT":  "RR",
         "Scenarist":  "Biddeloo Karel",
         "Tekenaar":  "Biddeloo Karel",
@@ -14788,7 +14824,7 @@
     },
     {
         "datum":  "2000-01-01",
-        "TITEL":  "De toverstaf\u0027",
+        "TITEL":  "De toverstaf",
         "SOORT":  "RR",
         "Scenarist":  "Biddeloo Karel",
         "Tekenaar":  "Biddeloo Karel",
@@ -15255,17 +15291,8 @@
         "Uitgever":  "Standaard Uitgeverij"
     },
     {
-        "datum":  "2014-12-24",
-        "TITEL":  "Legenden 2 : De ruil",
-        "SOORT":  "SAM",
-        "Scenarist":  "Di Giorgio  Jean-Francois",
-        "Tekenaar":  "Genêt Frédéric",
-        "NUMMER":  null,
-        "Uitgever":  "Daedalus"
-    },
-    {
-        "datum":  "2024-05-29",
-        "TITEL":  "Legenden 9 : De smaak van staal",
+        "datum":  "2024-11-16",
+        "TITEL":  "Legenden 8 : De terugkeer van Dogen",
         "SOORT":  "SAM",
         "Scenarist":  "Di Giorgio",
         "Tekenaar":  "Mormile",
@@ -15273,8 +15300,8 @@
         "Uitgever":  "Daedalus"
     },
     {
-        "datum":  "2024-11-16",
-        "TITEL":  "Legenden 8 : De terugkeer van Dogen",
+        "datum":  "2024-05-29",
+        "TITEL":  "Legenden 9 : De smaak van staal",
         "SOORT":  "SAM",
         "Scenarist":  "Di Giorgio",
         "Tekenaar":  "Mormile",
@@ -15291,42 +15318,6 @@
         "Uitgever":  "Daedalus"
     },
     {
-        "datum":  "2018-06-26",
-        "TITEL":  "Legenden 4 : De woedende wind",
-        "SOORT":  "SAM",
-        "Scenarist":  "Di Giorgio",
-        "Tekenaar":  "Genet",
-        "NUMMER":  null,
-        "Uitgever":  "Daedalus"
-    },
-    {
-        "datum":  "2017-12-17",
-        "TITEL":  "Legenden 3 :Het rode ochtendgloren",
-        "SOORT":  "SAM",
-        "Scenarist":  "Di Giorgio  Jean-Francois",
-        "Tekenaar":  "Genêt Frédéric",
-        "NUMMER":  null,
-        "Uitgever":  "Daedalus"
-    },
-    {
-        "datum":  "2019-10-30",
-        "TITEL":  "Legenden 5 : Uiterlijke Schijn",
-        "SOORT":  "SAM",
-        "Scenarist":  "Di Giorgio",
-        "Tekenaar":  "Mormile",
-        "NUMMER":  null,
-        "Uitgever":  "Daedalus"
-    },
-    {
-        "datum":  "2022-07-15",
-        "TITEL":  "Legenden 7 : Het eiland van de zwarte Yokai",
-        "SOORT":  "SAM",
-        "Scenarist":  "Di Giorgio",
-        "Tekenaar":  "Mormile",
-        "NUMMER":  null,
-        "Uitgever":  "Daedalus"
-    },
-    {
         "datum":  "2024-03-16",
         "TITEL":  "Origine 4 : De leer van een vader",
         "SOORT":  "SAM",
@@ -15336,20 +15327,11 @@
         "Uitgever":  "Daedalus"
     },
     {
-        "datum":  "2020-05-16",
-        "TITEL":  "Origine 2 : de wierookmeester",
+        "datum":  "2018-06-26",
+        "TITEL":  "Legenden 4 : De woedende wind",
         "SOORT":  "SAM",
         "Scenarist":  "Di Giorgio",
-        "Tekenaar":  "Vax",
-        "NUMMER":  null,
-        "Uitgever":  "Daedalus"
-    },
-    {
-        "datum":  "2020-11-28",
-        "TITEL":  "Legenden 6 : Reiko",
-        "SOORT":  "SAM",
-        "Scenarist":  "Di Giorgio",
-        "Tekenaar":  "Mormile",
+        "Tekenaar":  "Genet",
         "NUMMER":  null,
         "Uitgever":  "Daedalus"
     },
@@ -15363,8 +15345,62 @@
         "Uitgever":  "Daedalus"
     },
     {
+        "datum":  "2022-07-15",
+        "TITEL":  "Legenden 7 : Het eiland van de zwarte Yokai",
+        "SOORT":  "SAM",
+        "Scenarist":  "Di Giorgio",
+        "Tekenaar":  "Mormile",
+        "NUMMER":  null,
+        "Uitgever":  "Daedalus"
+    },
+    {
+        "datum":  "2019-10-30",
+        "TITEL":  "Legenden 5 : Uiterlijke Schijn",
+        "SOORT":  "SAM",
+        "Scenarist":  "Di Giorgio",
+        "Tekenaar":  "Mormile",
+        "NUMMER":  null,
+        "Uitgever":  "Daedalus"
+    },
+    {
         "datum":  "2013-11-01",
         "TITEL":  "Legenden 1 : Furiko",
+        "SOORT":  "SAM",
+        "Scenarist":  "Di Giorgio  Jean-Francois",
+        "Tekenaar":  "Genêt Frédéric",
+        "NUMMER":  null,
+        "Uitgever":  "Daedalus"
+    },
+    {
+        "datum":  "2020-05-16",
+        "TITEL":  "Origine 2 : de wierookmeester",
+        "SOORT":  "SAM",
+        "Scenarist":  "Di Giorgio",
+        "Tekenaar":  "Vax",
+        "NUMMER":  null,
+        "Uitgever":  "Daedalus"
+    },
+    {
+        "datum":  "2017-12-17",
+        "TITEL":  "Legenden 3 :Het rode ochtendgloren",
+        "SOORT":  "SAM",
+        "Scenarist":  "Di Giorgio  Jean-Francois",
+        "Tekenaar":  "Genêt Frédéric",
+        "NUMMER":  null,
+        "Uitgever":  "Daedalus"
+    },
+    {
+        "datum":  "2020-11-28",
+        "TITEL":  "Legenden 6 : Reiko",
+        "SOORT":  "SAM",
+        "Scenarist":  "Di Giorgio",
+        "Tekenaar":  "Mormile",
+        "NUMMER":  null,
+        "Uitgever":  "Daedalus"
+    },
+    {
+        "datum":  "2014-12-24",
+        "TITEL":  "Legenden 2 : De ruil",
         "SOORT":  "SAM",
         "Scenarist":  "Di Giorgio  Jean-Francois",
         "Tekenaar":  "Genêt Frédéric",
@@ -16498,7 +16534,79 @@
     },
     {
         "datum":  "2000-01-01",
+        "TITEL":  "Het geheim van de Kalmthoutse heide",
+        "SOORT":  "SW",
+        "Scenarist":  "Vandersteen Willy",
+        "Tekenaar":  "Vandersteen Willy",
+        "NUMMER":  null,
+        "Uitgever":  "Standaard Uitgeverij"
+    },
+    {
+        "datum":  "2000-01-01",
+        "TITEL":  "De secreto gladiatorum",
+        "SOORT":  "SW",
+        "Scenarist":  "Vandersteen Willy",
+        "Tekenaar":  "Vandersteen Willy",
+        "NUMMER":  null,
+        "Uitgever":  "Standaard Uitgeverij"
+    },
+    {
+        "datum":  "2000-01-01",
+        "TITEL":  "Pezige peekaah (fam)",
+        "SOORT":  "SW",
+        "Scenarist":  "Vandersteen Willy",
+        "Tekenaar":  "Vandersteen Willy",
+        "NUMMER":  null,
+        "Uitgever":  "Standaard Uitgeverij"
+    },
+    {
+        "datum":  "2000-01-01",
+        "TITEL":  "De parel in de lotusbloem",
+        "SOORT":  "SW",
+        "Scenarist":  "Vandersteen Willy",
+        "Tekenaar":  "Vandersteen Willy",
+        "NUMMER":  null,
+        "Uitgever":  "Standaard Uitgeverij"
+    },
+    {
+        "datum":  "2000-01-01",
         "TITEL":  "Sprookjesnacht aan zee",
+        "SOORT":  "SW",
+        "Scenarist":  "Vandersteen Willy",
+        "Tekenaar":  "Vandersteen Willy",
+        "NUMMER":  null,
+        "Uitgever":  "Standaard Uitgeverij"
+    },
+    {
+        "datum":  "2000-01-01",
+        "TITEL":  "De stenen broden=Les pains de Pierre",
+        "SOORT":  "SW",
+        "Scenarist":  "Vandersteen Willy",
+        "Tekenaar":  "Vandersteen Willy",
+        "NUMMER":  null,
+        "Uitgever":  "Standaard Uitgeverij"
+    },
+    {
+        "datum":  "2000-01-01",
+        "TITEL":  "ZEE ZON ZAND (stripboek)",
+        "SOORT":  "SW",
+        "Scenarist":  "Vandersteen Willy",
+        "Tekenaar":  "Vandersteen Willy",
+        "NUMMER":  null,
+        "Uitgever":  "Standaard Uitgeverij"
+    },
+    {
+        "datum":  "2000-01-01",
+        "TITEL":  "Spruiten voor Sprotje",
+        "SOORT":  "SW",
+        "Scenarist":  "Vandersteen Willy",
+        "Tekenaar":  "Vandersteen Willy",
+        "NUMMER":  null,
+        "Uitgever":  "Standaard Uitgeverij"
+    },
+    {
+        "datum":  "2000-01-01",
+        "TITEL":  "De mollige marmotten",
         "SOORT":  "SW",
         "Scenarist":  "Vandersteen Willy",
         "Tekenaar":  "Vandersteen Willy",
@@ -16517,78 +16625,6 @@
     {
         "datum":  "2000-01-01",
         "TITEL":  "Fata morgana",
-        "SOORT":  "SW",
-        "Scenarist":  "Vandersteen Willy",
-        "Tekenaar":  "Vandersteen Willy",
-        "NUMMER":  null,
-        "Uitgever":  "Standaard Uitgeverij"
-    },
-    {
-        "datum":  "2000-01-01",
-        "TITEL":  "De mollige marmotten",
-        "SOORT":  "SW",
-        "Scenarist":  "Vandersteen Willy",
-        "Tekenaar":  "Vandersteen Willy",
-        "NUMMER":  null,
-        "Uitgever":  "Standaard Uitgeverij"
-    },
-    {
-        "datum":  "2000-01-01",
-        "TITEL":  "Pezige peekaah (fam)",
-        "SOORT":  "SW",
-        "Scenarist":  "Vandersteen Willy",
-        "Tekenaar":  "Vandersteen Willy",
-        "NUMMER":  null,
-        "Uitgever":  "Standaard Uitgeverij"
-    },
-    {
-        "datum":  "2000-01-01",
-        "TITEL":  "De stenen broden=Les pains de Pierre",
-        "SOORT":  "SW",
-        "Scenarist":  "Vandersteen Willy",
-        "Tekenaar":  "Vandersteen Willy",
-        "NUMMER":  null,
-        "Uitgever":  "Standaard Uitgeverij"
-    },
-    {
-        "datum":  "2000-01-01",
-        "TITEL":  "Spruiten voor Sprotje",
-        "SOORT":  "SW",
-        "Scenarist":  "Vandersteen Willy",
-        "Tekenaar":  "Vandersteen Willy",
-        "NUMMER":  null,
-        "Uitgever":  "Standaard Uitgeverij"
-    },
-    {
-        "datum":  "2000-01-01",
-        "TITEL":  "ZEE ZON ZAND (stripboek)",
-        "SOORT":  "SW",
-        "Scenarist":  "Vandersteen Willy",
-        "Tekenaar":  "Vandersteen Willy",
-        "NUMMER":  null,
-        "Uitgever":  "Standaard Uitgeverij"
-    },
-    {
-        "datum":  "2000-01-01",
-        "TITEL":  "De secreto gladiatorum",
-        "SOORT":  "SW",
-        "Scenarist":  "Vandersteen Willy",
-        "Tekenaar":  "Vandersteen Willy",
-        "NUMMER":  null,
-        "Uitgever":  "Standaard Uitgeverij"
-    },
-    {
-        "datum":  "2000-01-01",
-        "TITEL":  "De parel in de lotusbloem",
-        "SOORT":  "SW",
-        "Scenarist":  "Vandersteen Willy",
-        "Tekenaar":  "Vandersteen Willy",
-        "NUMMER":  null,
-        "Uitgever":  "Standaard Uitgeverij"
-    },
-    {
-        "datum":  "2000-01-01",
-        "TITEL":  "Het geheim van de Kalmthoutse heide",
         "SOORT":  "SW",
         "Scenarist":  "Vandersteen Willy",
         "Tekenaar":  "Vandersteen Willy",
@@ -17892,24 +17928,6 @@
         "Uitgever":  "Glénat"
     },
     {
-        "datum":  "2024-08-31",
-        "TITEL":  "Saighan",
-        "SOORT":  "TH",
-        "Scenarist":  "Suezenko",
-        "Tekenaar":  "Yann",
-        "NUMMER":  null,
-        "Uitgever":  "Le Lombard"
-    },
-    {
-        "datum":  "2024-03-16",
-        "TITEL":  "Wendigo",
-        "SOORT":  "TH",
-        "Scenarist":  "Rouge",
-        "Tekenaar":  "Duval",
-        "NUMMER":  null,
-        "Uitgever":  "Le Lombard"
-    },
-    {
         "datum":  "2026-03-23",
         "TITEL":  "De ambergodin",
         "SOORT":  "TH",
@@ -17933,6 +17951,24 @@
         "SOORT":  "TH",
         "Scenarist":  "Etien",
         "Tekenaar":  "Legrand",
+        "NUMMER":  null,
+        "Uitgever":  "Le Lombard"
+    },
+    {
+        "datum":  "2024-08-31",
+        "TITEL":  "Saighan",
+        "SOORT":  "TH",
+        "Scenarist":  "Suezenko",
+        "Tekenaar":  "Yann",
+        "NUMMER":  null,
+        "Uitgever":  "Le Lombard"
+    },
+    {
+        "datum":  "2024-03-16",
+        "TITEL":  "Wendigo",
+        "SOORT":  "TH",
+        "Scenarist":  "Rouge",
+        "Tekenaar":  "Duval",
         "NUMMER":  null,
         "Uitgever":  "Le Lombard"
     },
@@ -18568,7 +18604,7 @@
     },
     {
         "datum":  "2018-03-31",
-        "TITEL":  "De kinderen van Belzagor Deel 1/2",
+        "TITEL":  "Episode 1",
         "SOORT":  "TNB",
         "Scenarist":  "Silverberg",
         "Tekenaar":  "Thirault",
@@ -18577,7 +18613,7 @@
     },
     {
         "datum":  "2018-03-31",
-        "TITEL":  "Episode 1",
+        "TITEL":  "De kinderen van Belzagor Deel 1/2",
         "SOORT":  "TNB",
         "Scenarist":  "Silverberg",
         "Tekenaar":  "Thirault",
@@ -19179,6 +19215,24 @@
         "Uitgever":  "Talent"
     },
     {
+        "datum":  "2006-09-02",
+        "TITEL":  "Het koninkrijk van vuur (Diosamante)",
+        "SOORT":  "VA",
+        "Scenarist":  "Gal",
+        "Tekenaar":  "Jodorowsky",
+        "NUMMER":  null,
+        "Uitgever":  "Arboris"
+    },
+    {
+        "datum":  "2006-09-02",
+        "TITEL":  "Brandstapel (Clan van de draak)",
+        "SOORT":  "VA",
+        "Scenarist":  "Corbeyran",
+        "Tekenaar":  "Suro Michel",
+        "NUMMER":  null,
+        "Uitgever":  "Talent"
+    },
+    {
         "datum":  "2010-08-07",
         "TITEL":  "Het geheim van Cixi (Cixi Van Troy 1 )",
         "SOORT":  "VA",
@@ -19188,78 +19242,6 @@
         "Uitgever":  "Uitgevery L"
     },
     {
-        "datum":  "2008-08-01",
-        "TITEL":  "Yunz de beshermgod (Beast 1 )",
-        "SOORT":  "VA",
-        "Scenarist":  "Cheilan",
-        "Tekenaar":  "Guerrero",
-        "NUMMER":  null,
-        "Uitgever":  "Le Lombard"
-    },
-    {
-        "datum":  "2016-01-01",
-        "TITEL":  "Amaury (Marie der draken 3)",
-        "SOORT":  "VA",
-        "Scenarist":  "Ange",
-        "Tekenaar":  "Demarez",
-        "NUMMER":  null,
-        "Uitgever":  "Silvester"
-    },
-    {
-        "datum":  "2013-11-01",
-        "TITEL":  "Rani 4 : Meesteres",
-        "SOORT":  "VA",
-        "Scenarist":  "Van Hamme Jean",
-        "Tekenaar":  "Alcante",
-        "NUMMER":  null,
-        "Uitgever":  "Le Lombard"
-    },
-    {
-        "datum":  "2009-12-01",
-        "TITEL":  "Camilla (Succubus 1)",
-        "SOORT":  "VA",
-        "Scenarist":  "Mosdi",
-        "Tekenaar":  "Paturaud",
-        "NUMMER":  null,
-        "Uitgever":  "Saga Uitgaven"
-    },
-    {
-        "datum":  "2013-07-01",
-        "TITEL":  "De meester van de abruzze(Het orakel van de maan )",
-        "SOORT":  "VA",
-        "Scenarist":  "Frederic Lenoir",
-        "Tekenaar":  "Griffo",
-        "NUMMER":  null,
-        "Uitgever":  "Glénat"
-    },
-    {
-        "datum":  "2010-05-01",
-        "TITEL":  "Box (Durf Je?)",
-        "SOORT":  "VA",
-        "Scenarist":  "Mounier Alain",
-        "Tekenaar":  "Mounier Alain",
-        "NUMMER":  null,
-        "Uitgever":  null
-    },
-    {
-        "datum":  "2010-07-01",
-        "TITEL":  "Deel 1 (Namibia )",
-        "SOORT":  "VA",
-        "Scenarist":  "Leo \u0026 Rodolphe",
-        "Tekenaar":  "Marchal",
-        "NUMMER":  null,
-        "Uitgever":  "Dargaud"
-    },
-    {
-        "datum":  "2010-07-01",
-        "TITEL":  "Zwarte Elfen ( Wet van de chaos 1)",
-        "SOORT":  "VA",
-        "Scenarist":  "Falba",
-        "Tekenaar":  "Tasiaux",
-        "NUMMER":  null,
-        "Uitgever":  "Talent"
-    },
-    {
         "datum":  "2010-08-28",
         "TITEL":  "Amazones van Troy (1 Yquem de Welwillende)",
         "SOORT":  "VA",
@@ -19267,15 +19249,6 @@
         "Tekenaar":  "Dany",
         "NUMMER":  null,
         "Uitgever":  "Uitgevery L"
-    },
-    {
-        "datum":  "2013-11-01",
-        "TITEL":  "Excalibur kronieken : eerste lied : pendragon",
-        "SOORT":  "VA",
-        "Scenarist":  "Istin",
-        "Tekenaar":  "Brion",
-        "NUMMER":  null,
-        "Uitgever":  "Daedalus"
     },
     {
         "datum":  "2012-01-10",
@@ -19296,22 +19269,76 @@
         "Uitgever":  "Uitgevery L"
     },
     {
-        "datum":  "2001-01-10",
-        "TITEL":  "Mesties (Lance Crow Dog 1)",
+        "datum":  "2003-12-27",
+        "TITEL":  "Waar is ons Lindsey (Pfaffs 1)",
         "SOORT":  "VA",
-        "Scenarist":  "Perrotin Serge",
-        "Tekenaar":  "Séjourné Gaël",
+        "Scenarist":  "Charel Chambre",
+        "Tekenaar":  "Charel Chambre",
         "NUMMER":  null,
-        "Uitgever":  "Talent"
+        "Uitgever":  "The house of books"
     },
     {
-        "datum":  "2008-06-01",
-        "TITEL":  "De eed van de Tengu (Bakemono 1)",
+        "datum":  "2013-07-01",
+        "TITEL":  "De meester van de abruzze(Het orakel van de maan )",
         "SOORT":  "VA",
-        "Scenarist":  "Sala Jean-Luc",
-        "Tekenaar":  "Sala Jean-Luc",
+        "Scenarist":  "Frederic Lenoir",
+        "Tekenaar":  "Griffo",
+        "NUMMER":  null,
+        "Uitgever":  "Glénat"
+    },
+    {
+        "datum":  "2006-09-02",
+        "TITEL":  "Het verbond (De aquanauten 3)",
+        "SOORT":  "VA",
+        "Scenarist":  "Parnotte",
+        "Tekenaar":  "Mallie",
+        "NUMMER":  null,
+        "Uitgever":  "Blitz"
+    },
+    {
+        "datum":  "2014-05-24",
+        "TITEL":  "Surcouf (1 De geboorte van een legende)",
+        "SOORT":  "VA",
+        "Scenarist":  "Eric Surcouf - Delalande",
+        "Tekenaar":  "Guy Michel",
+        "NUMMER":  null,
+        "Uitgever":  "Daedalus"
+    },
+    {
+        "datum":  "2013-11-01",
+        "TITEL":  "Excalibur kronieken : eerste lied : pendragon",
+        "SOORT":  "VA",
+        "Scenarist":  "Istin",
+        "Tekenaar":  "Brion",
+        "NUMMER":  null,
+        "Uitgever":  "Daedalus"
+    },
+    {
+        "datum":  "2013-11-01",
+        "TITEL":  "Rani 4 : Meesteres",
+        "SOORT":  "VA",
+        "Scenarist":  "Van Hamme Jean",
+        "Tekenaar":  "Alcante",
         "NUMMER":  null,
         "Uitgever":  "Le Lombard"
+    },
+    {
+        "datum":  "2021-12-02",
+        "TITEL":  "Onmenselijk",
+        "SOORT":  "VA",
+        "Scenarist":  "Bajram",
+        "Tekenaar":  "Mangin",
+        "NUMMER":  null,
+        "Uitgever":  "Daedalus"
+    },
+    {
+        "datum":  "2000-01-01",
+        "TITEL":  "Roulez jeunesse",
+        "SOORT":  "VA",
+        "Scenarist":  "Van Die Jan - Plijnaar Wilbert",
+        "Tekenaar":  "Van Der Kroft Robert",
+        "NUMMER":  null,
+        "Uitgever":  "Wiroja"
     },
     {
         "datum":  "2012-07-01",
@@ -19323,112 +19350,13 @@
         "Uitgever":  "Le Lombard"
     },
     {
-        "datum":  "2010-07-01",
-        "TITEL":  "Laona (Toran 2)",
-        "SOORT":  "VA",
-        "Scenarist":  "Plongeon",
-        "Tekenaar":  "Peynet",
-        "NUMMER":  null,
-        "Uitgever":  "Talent"
-    },
-    {
-        "datum":  "2006-11-30",
-        "TITEL":  "Bescherming verzekerd (Jerry Mail 1)",
-        "SOORT":  "VA",
-        "Scenarist":  "Lehir",
-        "Tekenaar":  "Diaz",
-        "NUMMER":  null,
-        "Uitgever":  "Blitz"
-    },
-    {
-        "datum":  "2008-08-01",
-        "TITEL":  "Het mysterie van Baharia (challenger 1)",
-        "SOORT":  "VA",
-        "Scenarist":  "Tramaux",
-        "Tekenaar":  "Deubelbeiss",
-        "NUMMER":  null,
-        "Uitgever":  "Casterman"
-    },
-    {
-        "datum":  "2006-05-29",
-        "TITEL":  "Laona (Toran 1)",
-        "SOORT":  "VA",
-        "Scenarist":  "Plongeon",
-        "Tekenaar":  "Peynet",
-        "NUMMER":  null,
-        "Uitgever":  "Talent"
-    },
-    {
         "datum":  "2007-07-24",
-        "TITEL":  "de nacht van de cobra (james healer 1)",
+        "TITEL":  "Terreur",
         "SOORT":  "VA",
-        "Scenarist":  "Swolfs",
-        "Tekenaar":  "De vita",
+        "Scenarist":  "Follet",
+        "Tekenaar":  "Duchateau Andre Paul",
         "NUMMER":  null,
         "Uitgever":  "Le Lombard"
-    },
-    {
-        "datum":  "2006-11-23",
-        "TITEL":  "De oslaanse Citadel (Asceltis 1)",
-        "SOORT":  "VA",
-        "Scenarist":  "Jarry",
-        "Tekenaar":  "Istin",
-        "NUMMER":  null,
-        "Uitgever":  "Blitz"
-    },
-    {
-        "datum":  "2006-11-28",
-        "TITEL":  "Wolverine 77",
-        "SOORT":  "VA",
-        "Scenarist":  "Rucka",
-        "Tekenaar":  "Robertson",
-        "NUMMER":  null,
-        "Uitgever":  null
-    },
-    {
-        "datum":  "2006-11-28",
-        "TITEL":  "Platte humor (Kids van Troy 1)",
-        "SOORT":  "VA",
-        "Scenarist":  "Arleston",
-        "Tekenaar":  "Tarquin",
-        "NUMMER":  null,
-        "Uitgever":  "Talent"
-    },
-    {
-        "datum":  "2006-03-22",
-        "TITEL":  "Lagna (Toran 1)",
-        "SOORT":  "VA",
-        "Scenarist":  "Plongeon",
-        "Tekenaar":  "Peynet",
-        "NUMMER":  null,
-        "Uitgever":  "Talent"
-    },
-    {
-        "datum":  "2006-11-30",
-        "TITEL":  "Het raadsel van de Luna",
-        "SOORT":  "VA",
-        "Scenarist":  "Istin",
-        "Tekenaar":  "Dim D.",
-        "NUMMER":  null,
-        "Uitgever":  "Blitz"
-    },
-    {
-        "datum":  "2007-07-24",
-        "TITEL":  "Gael (Kabbala 1)",
-        "SOORT":  "VA",
-        "Scenarist":  "Charlet Gregory",
-        "Tekenaar":  "Charlet Gregory",
-        "NUMMER":  null,
-        "Uitgever":  "Dargaud"
-    },
-    {
-        "datum":  "2006-12-04",
-        "TITEL":  "Het toverboek van Haleth",
-        "SOORT":  "VA",
-        "Scenarist":  "Istin",
-        "Tekenaar":  "Dim. D.",
-        "NUMMER":  null,
-        "Uitgever":  "Blitz"
     },
     {
         "datum":  "2006-12-04",
@@ -19476,6 +19404,114 @@
         "Uitgever":  "Blitz"
     },
     {
+        "datum":  "2008-08-01",
+        "TITEL":  "Het mysterie van Baharia (challenger 1)",
+        "SOORT":  "VA",
+        "Scenarist":  "Tramaux",
+        "Tekenaar":  "Deubelbeiss",
+        "NUMMER":  null,
+        "Uitgever":  "Casterman"
+    },
+    {
+        "datum":  "2008-08-01",
+        "TITEL":  "Mag het iets meer zijn (vrouwen int wit 28)",
+        "SOORT":  "VA",
+        "Scenarist":  "Cauvin",
+        "Tekenaar":  "Bercovici",
+        "NUMMER":  null,
+        "Uitgever":  "Dupuis"
+    },
+    {
+        "datum":  "2006-09-02",
+        "TITEL":  "Het zwevende woud (Finn 1)",
+        "SOORT":  "VA",
+        "Scenarist":  null,
+        "Tekenaar":  "Arnaud Letterier",
+        "NUMMER":  null,
+        "Uitgever":  "Talent"
+    },
+    {
+        "datum":  "2007-07-24",
+        "TITEL":  "de nacht van de cobra (james healer 1)",
+        "SOORT":  "VA",
+        "Scenarist":  "Swolfs",
+        "Tekenaar":  "De vita",
+        "NUMMER":  null,
+        "Uitgever":  "Le Lombard"
+    },
+    {
+        "datum":  "2006-11-30",
+        "TITEL":  "Het raadsel van de Luna",
+        "SOORT":  "VA",
+        "Scenarist":  "Istin",
+        "Tekenaar":  "Dim D.",
+        "NUMMER":  null,
+        "Uitgever":  "Blitz"
+    },
+    {
+        "datum":  "2007-07-24",
+        "TITEL":  "Gael (Kabbala 1)",
+        "SOORT":  "VA",
+        "Scenarist":  "Charlet Gregory",
+        "Tekenaar":  "Charlet Gregory",
+        "NUMMER":  null,
+        "Uitgever":  "Dargaud"
+    },
+    {
+        "datum":  "2007-07-24",
+        "TITEL":  "De honden van god (Millenium 1)",
+        "SOORT":  "VA",
+        "Scenarist":  "Nolane Richard d.",
+        "Tekenaar":  "Miville-Deschenes Francois",
+        "NUMMER":  null,
+        "Uitgever":  "Arboris"
+    },
+    {
+        "datum":  "2008-06-01",
+        "TITEL":  "De eed van de Tengu (Bakemono 1)",
+        "SOORT":  "VA",
+        "Scenarist":  "Sala Jean-Luc",
+        "Tekenaar":  "Sala Jean-Luc",
+        "NUMMER":  null,
+        "Uitgever":  "Le Lombard"
+    },
+    {
+        "datum":  "2008-01-26",
+        "TITEL":  "Girodoess (Jeugdjaren van Navis 2)",
+        "SOORT":  "VA",
+        "Scenarist":  "Morvan / Buchet",
+        "Tekenaar":  "Munuera",
+        "NUMMER":  null,
+        "Uitgever":  "Arboris"
+    },
+    {
+        "datum":  "2014-12-24",
+        "TITEL":  "In de nacht der tijden (De strijd om het vuur 1)",
+        "SOORT":  "VA",
+        "Scenarist":  "Roudier",
+        "Tekenaar":  "Champelovier",
+        "NUMMER":  null,
+        "Uitgever":  null
+    },
+    {
+        "datum":  "2016-01-01",
+        "TITEL":  "Amaury (Marie der draken 3)",
+        "SOORT":  "VA",
+        "Scenarist":  "Ange",
+        "Tekenaar":  "Demarez",
+        "NUMMER":  null,
+        "Uitgever":  "Silvester"
+    },
+    {
+        "datum":  "2011-05-01",
+        "TITEL":  "Deel 2 (Namibia )",
+        "SOORT":  "VA",
+        "Scenarist":  "Leo \u0026 Rodolphe",
+        "Tekenaar":  "Marchal",
+        "NUMMER":  null,
+        "Uitgever":  "Dargaud"
+    },
+    {
         "datum":  "2007-07-24",
         "TITEL":  "de vijfde man",
         "SOORT":  "VA",
@@ -19483,6 +19519,159 @@
         "Tekenaar":  "Claeys",
         "NUMMER":  null,
         "Uitgever":  null
+    },
+    {
+        "datum":  "2009-12-01",
+        "TITEL":  "Camilla (Succubus 1)",
+        "SOORT":  "VA",
+        "Scenarist":  "Mosdi",
+        "Tekenaar":  "Paturaud",
+        "NUMMER":  null,
+        "Uitgever":  "Saga Uitgaven"
+    },
+    {
+        "datum":  "2015-09-18",
+        "TITEL":  "Bagara (Norsto 1 )",
+        "SOORT":  "VA",
+        "Scenarist":  "Vanloffelt",
+        "Tekenaar":  "Ronzon",
+        "NUMMER":  null,
+        "Uitgever":  "Blitz"
+    },
+    {
+        "datum":  "2010-07-01",
+        "TITEL":  "Zwarte Elfen ( Wet van de chaos 1)",
+        "SOORT":  "VA",
+        "Scenarist":  "Falba",
+        "Tekenaar":  "Tasiaux",
+        "NUMMER":  null,
+        "Uitgever":  "Talent"
+    },
+    {
+        "datum":  "2010-07-01",
+        "TITEL":  "Laona (Toran 2)",
+        "SOORT":  "VA",
+        "Scenarist":  "Plongeon",
+        "Tekenaar":  "Peynet",
+        "NUMMER":  null,
+        "Uitgever":  "Talent"
+    },
+    {
+        "datum":  "2010-07-01",
+        "TITEL":  "Deel 1 (Namibia )",
+        "SOORT":  "VA",
+        "Scenarist":  "Leo \u0026 Rodolphe",
+        "Tekenaar":  "Marchal",
+        "NUMMER":  null,
+        "Uitgever":  "Dargaud"
+    },
+    {
+        "datum":  "2010-05-01",
+        "TITEL":  "Box (Durf Je?)",
+        "SOORT":  "VA",
+        "Scenarist":  "Mounier Alain",
+        "Tekenaar":  "Mounier Alain",
+        "NUMMER":  null,
+        "Uitgever":  null
+    },
+    {
+        "datum":  "2006-02-18",
+        "TITEL":  "Zwart bloed (nachtelijk rood 1)",
+        "SOORT":  "VA",
+        "Scenarist":  "Nhieu",
+        "Tekenaar":  "Nhieu",
+        "NUMMER":  null,
+        "Uitgever":  "Talent"
+    },
+    {
+        "datum":  "2014-05-24",
+        "TITEL":  "Het dodenrijk (Challenger 2)",
+        "SOORT":  "VA",
+        "Scenarist":  "Deubelbeiss",
+        "Tekenaar":  "Tramaux",
+        "NUMMER":  null,
+        "Uitgever":  "Casterman"
+    },
+    {
+        "datum":  "2006-12-04",
+        "TITEL":  "Het toverboek van Haleth",
+        "SOORT":  "VA",
+        "Scenarist":  "Istin",
+        "Tekenaar":  "Dim. D.",
+        "NUMMER":  null,
+        "Uitgever":  "Blitz"
+    },
+    {
+        "datum":  "2006-03-22",
+        "TITEL":  "Lagna (Toran 1)",
+        "SOORT":  "VA",
+        "Scenarist":  "Plongeon",
+        "Tekenaar":  "Peynet",
+        "NUMMER":  null,
+        "Uitgever":  "Talent"
+    },
+    {
+        "datum":  "2006-11-30",
+        "TITEL":  "Bescherming verzekerd (Jerry Mail 1)",
+        "SOORT":  "VA",
+        "Scenarist":  "Lehir",
+        "Tekenaar":  "Diaz",
+        "NUMMER":  null,
+        "Uitgever":  "Blitz"
+    },
+    {
+        "datum":  "2006-05-29",
+        "TITEL":  "Laona (Toran 1)",
+        "SOORT":  "VA",
+        "Scenarist":  "Plongeon",
+        "Tekenaar":  "Peynet",
+        "NUMMER":  null,
+        "Uitgever":  "Talent"
+    },
+    {
+        "datum":  "2014-05-24",
+        "TITEL":  "Schemerlanden ( Lea 1)",
+        "SOORT":  "VA",
+        "Scenarist":  "Plongeon",
+        "Tekenaar":  "Mounge",
+        "NUMMER":  null,
+        "Uitgever":  "Talent"
+    },
+    {
+        "datum":  "2008-08-01",
+        "TITEL":  "Yunz de beshermgod (Beast 1 )",
+        "SOORT":  "VA",
+        "Scenarist":  "Cheilan",
+        "Tekenaar":  "Guerrero",
+        "NUMMER":  null,
+        "Uitgever":  "Le Lombard"
+    },
+    {
+        "datum":  "2006-11-23",
+        "TITEL":  "De oslaanse Citadel (Asceltis 1)",
+        "SOORT":  "VA",
+        "Scenarist":  "Jarry",
+        "Tekenaar":  "Istin",
+        "NUMMER":  null,
+        "Uitgever":  "Blitz"
+    },
+    {
+        "datum":  "2006-11-28",
+        "TITEL":  "Wolverine 77",
+        "SOORT":  "VA",
+        "Scenarist":  "Rucka",
+        "Tekenaar":  "Robertson",
+        "NUMMER":  null,
+        "Uitgever":  null
+    },
+    {
+        "datum":  "2006-11-28",
+        "TITEL":  "Platte humor (Kids van Troy 1)",
+        "SOORT":  "VA",
+        "Scenarist":  "Arleston",
+        "Tekenaar":  "Tarquin",
+        "NUMMER":  null,
+        "Uitgever":  "Talent"
     },
     {
         "datum":  "2006-11-30",
@@ -19503,105 +19692,6 @@
         "Uitgever":  "Blitz"
     },
     {
-        "datum":  "2014-12-24",
-        "TITEL":  "In de nacht der tijden (De strijd om het vuur 1)",
-        "SOORT":  "VA",
-        "Scenarist":  "Roudier",
-        "Tekenaar":  "Champelovier",
-        "NUMMER":  null,
-        "Uitgever":  null
-    },
-    {
-        "datum":  "2014-05-24",
-        "TITEL":  "Surcouf (1 De geboorte van een legende)",
-        "SOORT":  "VA",
-        "Scenarist":  "Eric Surcouf - Delalande",
-        "Tekenaar":  "Guy Michel",
-        "NUMMER":  null,
-        "Uitgever":  "Daedalus"
-    },
-    {
-        "datum":  "2003-12-27",
-        "TITEL":  "Waar is ons Lindsey (Pfaffs 1)",
-        "SOORT":  "VA",
-        "Scenarist":  "Charel Chambre",
-        "Tekenaar":  "Charel Chambre",
-        "NUMMER":  null,
-        "Uitgever":  "The house of books"
-    },
-    {
-        "datum":  "2008-01-26",
-        "TITEL":  "Girodoess (Jeugdjaren van Navis 2)",
-        "SOORT":  "VA",
-        "Scenarist":  "Morvan / Buchet",
-        "Tekenaar":  "Munuera",
-        "NUMMER":  null,
-        "Uitgever":  "Arboris"
-    },
-    {
-        "datum":  "2011-05-01",
-        "TITEL":  "Deel 2 (Namibia )",
-        "SOORT":  "VA",
-        "Scenarist":  "Leo \u0026 Rodolphe",
-        "Tekenaar":  "Marchal",
-        "NUMMER":  null,
-        "Uitgever":  "Dargaud"
-    },
-    {
-        "datum":  "2006-09-02",
-        "TITEL":  "Brandstapel (Clan van de draak)",
-        "SOORT":  "VA",
-        "Scenarist":  "Corbeyran",
-        "Tekenaar":  "Suro Michel",
-        "NUMMER":  null,
-        "Uitgever":  "Talent"
-    },
-    {
-        "datum":  "2007-07-24",
-        "TITEL":  "Terreur",
-        "SOORT":  "VA",
-        "Scenarist":  "Follet",
-        "Tekenaar":  "Duchateau Andre Paul",
-        "NUMMER":  null,
-        "Uitgever":  "Le Lombard"
-    },
-    {
-        "datum":  "2006-09-02",
-        "TITEL":  "Het zwevende woud (Finn 1)",
-        "SOORT":  "VA",
-        "Scenarist":  null,
-        "Tekenaar":  "Arnaud Letterier",
-        "NUMMER":  null,
-        "Uitgever":  "Talent"
-    },
-    {
-        "datum":  "2008-08-01",
-        "TITEL":  "Mag het iets meer zijn (vrouwen int wit 28)",
-        "SOORT":  "VA",
-        "Scenarist":  "Cauvin",
-        "Tekenaar":  "Bercovici",
-        "NUMMER":  null,
-        "Uitgever":  "Dupuis"
-    },
-    {
-        "datum":  "2006-09-02",
-        "TITEL":  "Het verbond (De aquanauten 3)",
-        "SOORT":  "VA",
-        "Scenarist":  "Parnotte",
-        "Tekenaar":  "Mallie",
-        "NUMMER":  null,
-        "Uitgever":  "Blitz"
-    },
-    {
-        "datum":  "2014-05-24",
-        "TITEL":  "Het dodenrijk (Challenger 2)",
-        "SOORT":  "VA",
-        "Scenarist":  "Deubelbeiss",
-        "Tekenaar":  "Tramaux",
-        "NUMMER":  null,
-        "Uitgever":  "Casterman"
-    },
-    {
         "datum":  "2014-05-24",
         "TITEL":  "Het mysterie van Baharia (Challenger 2)",
         "SOORT":  "VA",
@@ -19611,85 +19701,22 @@
         "Uitgever":  "Casterman"
     },
     {
-        "datum":  "2014-05-24",
-        "TITEL":  "Schemerlanden ( Lea 1)",
+        "datum":  "2000-01-01",
+        "TITEL":  "In de naam van de wet en mister pinkerton(c.Kid 1)",
         "SOORT":  "VA",
-        "Scenarist":  "Plongeon",
-        "Tekenaar":  "Mounge",
+        "Scenarist":  "Pearce",
+        "Tekenaar":  "Léthurgie",
         "NUMMER":  null,
         "Uitgever":  "Talent"
     },
     {
-        "datum":  "2015-09-18",
-        "TITEL":  "Bagara (Norsto 1 )",
+        "datum":  "2000-01-01",
+        "TITEL":  "Pyrenee",
         "SOORT":  "VA",
-        "Scenarist":  "Vanloffelt",
-        "Tekenaar":  "Ronzon",
-        "NUMMER":  null,
-        "Uitgever":  "Blitz"
-    },
-    {
-        "datum":  "2006-02-18",
-        "TITEL":  "Zwart bloed (nachtelijk rood 1)",
-        "SOORT":  "VA",
-        "Scenarist":  "Nhieu",
-        "Tekenaar":  "Nhieu",
+        "Scenarist":  "Loisel",
+        "Tekenaar":  "Sternis",
         "NUMMER":  null,
         "Uitgever":  "Talent"
-    },
-    {
-        "datum":  "2007-07-24",
-        "TITEL":  "De honden van god (Millenium 1)",
-        "SOORT":  "VA",
-        "Scenarist":  "Nolane Richard d.",
-        "Tekenaar":  "Miville-Deschenes Francois",
-        "NUMMER":  null,
-        "Uitgever":  "Arboris"
-    },
-    {
-        "datum":  "2006-09-02",
-        "TITEL":  "Het koninkrijk van vuur (Diosamante)",
-        "SOORT":  "VA",
-        "Scenarist":  "Gal",
-        "Tekenaar":  "Jodorowsky",
-        "NUMMER":  null,
-        "Uitgever":  "Arboris"
-    },
-    {
-        "datum":  "2000-01-01",
-        "TITEL":  "Het leven van Johannes PaulusII",
-        "SOORT":  "VA",
-        "Scenarist":  "Malinsky Mieczylaw",
-        "Tekenaar":  null,
-        "NUMMER":  null,
-        "Uitgever":  "Standaard Uitgeverij"
-    },
-    {
-        "datum":  "2000-01-01",
-        "TITEL":  "Plutonium",
-        "SOORT":  "VA",
-        "Scenarist":  null,
-        "Tekenaar":  null,
-        "NUMMER":  null,
-        "Uitgever":  null
-    },
-    {
-        "datum":  "2001-04-27",
-        "TITEL":  "De Waterratten",
-        "SOORT":  "VA",
-        "Scenarist":  "Wilson Colin",
-        "Tekenaar":  "Rennie Gordon",
-        "NUMMER":  null,
-        "Uitgever":  "Prestige"
-    },
-    {
-        "datum":  "2000-01-01",
-        "TITEL":  "De weg naar Valparaiso (de erfgenaam 1)",
-        "SOORT":  "VA",
-        "Scenarist":  "Cothias",
-        "Tekenaar":  "Juszezak",
-        "NUMMER":  null,
-        "Uitgever":  "Dargaud"
     },
     {
         "datum":  "2001-10-03",
@@ -19764,13 +19791,13 @@
         "Uitgever":  null
     },
     {
-        "datum":  "2001-06-06",
-        "TITEL":  "De vraatkevers",
+        "datum":  "2000-12-01",
+        "TITEL":  "Het as van de maandag",
         "SOORT":  "VA",
-        "Scenarist":  "Paty Christian",
-        "Tekenaar":  "Paty Christian",
+        "Scenarist":  "Stalner Eric",
+        "Tekenaar":  "Stalner Eric",
         "NUMMER":  null,
-        "Uitgever":  "Arboris"
+        "Uitgever":  "Blitz"
     },
     {
         "datum":  "2000-01-01",
@@ -19782,22 +19809,22 @@
         "Uitgever":  "Dargaud"
     },
     {
-        "datum":  "2000-12-01",
-        "TITEL":  "De vampier van het Moeras(doodsbang 1)",
+        "datum":  "2000-01-01",
+        "TITEL":  "Het leven van Johannes PaulusII",
         "SOORT":  "VA",
-        "Scenarist":  "Vanholme Virginie",
-        "Tekenaar":  "Mauricet",
+        "Scenarist":  "Malinsky Mieczylaw",
+        "Tekenaar":  null,
         "NUMMER":  null,
-        "Uitgever":  "Casterman"
+        "Uitgever":  "Standaard Uitgeverij"
     },
     {
-        "datum":  "2000-12-01",
-        "TITEL":  "Het manuscript van Judas (H onderzoek v Scapola 1)",
+        "datum":  "2001-04-27",
+        "TITEL":  "De Waterratten",
         "SOORT":  "VA",
-        "Scenarist":  "Van Linthout Georges",
-        "Tekenaar":  "Stibane",
+        "Scenarist":  "Wilson Colin",
+        "Tekenaar":  "Rennie Gordon",
         "NUMMER":  null,
-        "Uitgever":  "Casterman"
+        "Uitgever":  "Prestige"
     },
     {
         "datum":  "2000-01-01",
@@ -19809,11 +19836,11 @@
         "Uitgever":  "Talent"
     },
     {
-        "datum":  "2000-01-01",
-        "TITEL":  "In de naam van de wet en mister pinkerton(c.Kid 1)",
+        "datum":  "2001-03-06",
+        "TITEL":  "De vrouwen van Talent II",
         "SOORT":  "VA",
-        "Scenarist":  "Pearce",
-        "Tekenaar":  "Léthurgie",
+        "Scenarist":  null,
+        "Tekenaar":  null,
         "NUMMER":  null,
         "Uitgever":  "Talent"
     },
@@ -19845,6 +19872,15 @@
         "Uitgever":  "Talent"
     },
     {
+        "datum":  "2001-01-10",
+        "TITEL":  "Mesties (Lance Crow Dog 1)",
+        "SOORT":  "VA",
+        "Scenarist":  "Perrotin Serge",
+        "Tekenaar":  "Séjourné Gaël",
+        "NUMMER":  null,
+        "Uitgever":  "Talent"
+    },
+    {
         "datum":  "2000-12-01",
         "TITEL":  "Metcalf (Milana \u0026 Arlof 1)",
         "SOORT":  "VA",
@@ -19852,15 +19888,6 @@
         "Tekenaar":  "Rouan",
         "NUMMER":  null,
         "Uitgever":  "Talent"
-    },
-    {
-        "datum":  "2000-12-01",
-        "TITEL":  "No Limits",
-        "SOORT":  "VA",
-        "Scenarist":  "Derib",
-        "Tekenaar":  "Derib",
-        "NUMMER":  null,
-        "Uitgever":  "Le Lombard"
     },
     {
         "datum":  "2000-12-16",
@@ -19872,8 +19899,44 @@
         "Uitgever":  "Galatea"
     },
     {
+        "datum":  "2000-12-01",
+        "TITEL":  "No Limits",
+        "SOORT":  "VA",
+        "Scenarist":  "Derib",
+        "Tekenaar":  "Derib",
+        "NUMMER":  null,
+        "Uitgever":  "Le Lombard"
+    },
+    {
         "datum":  "2000-01-01",
         "TITEL":  "Noortje 6 : kookt over",
+        "SOORT":  "VA",
+        "Scenarist":  null,
+        "Tekenaar":  null,
+        "NUMMER":  null,
+        "Uitgever":  null
+    },
+    {
+        "datum":  "2001-10-03",
+        "TITEL":  "Ouverture (De Vliegende Hollander 1)",
+        "SOORT":  "VA",
+        "Scenarist":  "Staller Jack",
+        "Tekenaar":  "Staller Jack",
+        "NUMMER":  null,
+        "Uitgever":  "Arboris"
+    },
+    {
+        "datum":  "2000-01-01",
+        "TITEL":  "Tierras Calientes (Tequila Desperados 1)",
+        "SOORT":  "VA",
+        "Scenarist":  "Marazano Richard",
+        "Tekenaar":  "Cassini",
+        "NUMMER":  null,
+        "Uitgever":  "Talent"
+    },
+    {
+        "datum":  "2000-01-01",
+        "TITEL":  "Pierrot de dwaas",
         "SOORT":  "VA",
         "Scenarist":  null,
         "Tekenaar":  null,
@@ -19890,31 +19953,31 @@
         "Uitgever":  "Dargaud"
     },
     {
-        "datum":  "2000-01-01",
-        "TITEL":  "Pierrot de dwaas",
+        "datum":  "2001-06-28",
+        "TITEL":  "Psybom (Siloe 1)",
         "SOORT":  "VA",
-        "Scenarist":  null,
-        "Tekenaar":  null,
-        "NUMMER":  null,
-        "Uitgever":  null
-    },
-    {
-        "datum":  "2000-12-01",
-        "TITEL":  "Het as van de maandag",
-        "SOORT":  "VA",
-        "Scenarist":  "Stalner Eric",
-        "Tekenaar":  "Stalner Eric",
+        "Scenarist":  "Le Tendre",
+        "Tekenaar":  "Servain",
         "NUMMER":  null,
         "Uitgever":  "Blitz"
     },
     {
-        "datum":  "2000-01-01",
-        "TITEL":  "De bloedbruiloft",
+        "datum":  "2000-12-01",
+        "TITEL":  "Het manuscript van Judas (H onderzoek v Scapola 1)",
         "SOORT":  "VA",
-        "Scenarist":  "Van Hamme Jean",
-        "Tekenaar":  "Hermann",
+        "Scenarist":  "Van Linthout Georges",
+        "Tekenaar":  "Stibane",
         "NUMMER":  null,
-        "Uitgever":  "Dupuis"
+        "Uitgever":  "Casterman"
+    },
+    {
+        "datum":  "2000-12-01",
+        "TITEL":  "De boom van de twee lentes",
+        "SOORT":  "VA",
+        "Scenarist":  "Miel Rudi",
+        "Tekenaar":  "Will",
+        "NUMMER":  null,
+        "Uitgever":  "Le Lombard"
     },
     {
         "datum":  "2018-12-23",
@@ -20016,40 +20079,40 @@
         "Uitgever":  "Le Lombard"
     },
     {
-        "datum":  "2001-03-06",
-        "TITEL":  "De vrouwen van Talent II",
+        "datum":  "2000-01-01",
+        "TITEL":  "De 4de macht",
+        "SOORT":  "VA",
+        "Scenarist":  "Gimenez Juan",
+        "Tekenaar":  "Gimenez Juan",
+        "NUMMER":  null,
+        "Uitgever":  null
+    },
+    {
+        "datum":  "2000-01-01",
+        "TITEL":  "De weg naar Valparaiso (de erfgenaam 1)",
+        "SOORT":  "VA",
+        "Scenarist":  "Cothias",
+        "Tekenaar":  "Juszezak",
+        "NUMMER":  null,
+        "Uitgever":  "Dargaud"
+    },
+    {
+        "datum":  "2000-01-01",
+        "TITEL":  "De bloedbruiloft",
+        "SOORT":  "VA",
+        "Scenarist":  "Van Hamme Jean",
+        "Tekenaar":  "Hermann",
+        "NUMMER":  null,
+        "Uitgever":  "Dupuis"
+    },
+    {
+        "datum":  "2000-01-01",
+        "TITEL":  "Plutonium",
         "SOORT":  "VA",
         "Scenarist":  null,
         "Tekenaar":  null,
         "NUMMER":  null,
-        "Uitgever":  "Talent"
-    },
-    {
-        "datum":  "2000-01-01",
-        "TITEL":  "De anomalie ( Megalex 1)",
-        "SOORT":  "VA",
-        "Scenarist":  "Jodorowsky Alexandro",
-        "Tekenaar":  "Beltran Fred",
-        "NUMMER":  null,
-        "Uitgever":  "Arboris"
-    },
-    {
-        "datum":  "2001-10-03",
-        "TITEL":  "Ouverture (De Vliegende Hollander 1)",
-        "SOORT":  "VA",
-        "Scenarist":  "Staller Jack",
-        "Tekenaar":  "Staller Jack",
-        "NUMMER":  null,
-        "Uitgever":  "Arboris"
-    },
-    {
-        "datum":  "2000-12-01",
-        "TITEL":  "De boom van de twee lentes",
-        "SOORT":  "VA",
-        "Scenarist":  "Miel Rudi",
-        "Tekenaar":  "Will",
-        "NUMMER":  null,
-        "Uitgever":  "Le Lombard"
+        "Uitgever":  null
     },
     {
         "datum":  "2000-01-01",
@@ -20151,22 +20214,40 @@
         "Uitgever":  "Talent"
     },
     {
-        "datum":  "2000-01-01",
-        "TITEL":  "De 4de macht",
+        "datum":  "2000-12-01",
+        "TITEL":  "De vampier van het Moeras(doodsbang 1)",
         "SOORT":  "VA",
-        "Scenarist":  "Gimenez Juan",
-        "Tekenaar":  "Gimenez Juan",
+        "Scenarist":  "Vanholme Virginie",
+        "Tekenaar":  "Mauricet",
         "NUMMER":  null,
-        "Uitgever":  null
+        "Uitgever":  "Casterman"
+    },
+    {
+        "datum":  "2001-06-06",
+        "TITEL":  "De vraatkevers",
+        "SOORT":  "VA",
+        "Scenarist":  "Paty Christian",
+        "Tekenaar":  "Paty Christian",
+        "NUMMER":  null,
+        "Uitgever":  "Arboris"
     },
     {
         "datum":  "2000-01-01",
-        "TITEL":  "Wyoming Doll",
+        "TITEL":  "De anomalie ( Megalex 1)",
         "SOORT":  "VA",
-        "Scenarist":  "Franz",
-        "Tekenaar":  "Franz",
+        "Scenarist":  "Jodorowsky Alexandro",
+        "Tekenaar":  "Beltran Fred",
         "NUMMER":  null,
-        "Uitgever":  "Dargaud"
+        "Uitgever":  "Arboris"
+    },
+    {
+        "datum":  "2000-01-01",
+        "TITEL":  "WK : Van 1930 tot 1962",
+        "SOORT":  "VA",
+        "Scenarist":  null,
+        "Tekenaar":  null,
+        "NUMMER":  null,
+        "Uitgever":  null
     },
     {
         "datum":  "2000-01-01",
@@ -20178,13 +20259,13 @@
         "Uitgever":  "Arboris"
     },
     {
-        "datum":  "2000-01-01",
-        "TITEL":  "Duizend en één problemen (Troll 3)",
+        "datum":  "2026-09-23",
+        "TITEL":  "Gevangen -2",
         "SOORT":  "VA",
-        "Scenarist":  "Morvan",
-        "Tekenaar":  "Sfar",
+        "Scenarist":  "Riviere",
+        "Tekenaar":  "Ormiere",
         "NUMMER":  null,
-        "Uitgever":  "Talent"
+        "Uitgever":  "Daedalus"
     },
     {
         "datum":  "2000-01-01",
@@ -20194,15 +20275,6 @@
         "Tekenaar":  "Ouali",
         "NUMMER":  null,
         "Uitgever":  "Talent"
-    },
-    {
-        "datum":  "2001-06-28",
-        "TITEL":  "Psybom (Siloe 1)",
-        "SOORT":  "VA",
-        "Scenarist":  "Le Tendre",
-        "Tekenaar":  "Servain",
-        "NUMMER":  null,
-        "Uitgever":  "Blitz"
     },
     {
         "datum":  "2007-07-24",
@@ -20232,15 +20304,6 @@
         "Uitgever":  "Daedalus"
     },
     {
-        "datum":  "2021-12-02",
-        "TITEL":  "Onmenselijk",
-        "SOORT":  "VA",
-        "Scenarist":  "Bajram",
-        "Tekenaar":  "Mangin",
-        "NUMMER":  null,
-        "Uitgever":  "Daedalus"
-    },
-    {
         "datum":  "2002-12-15",
         "TITEL":  "Zwarte Saskia",
         "SOORT":  "VA",
@@ -20248,6 +20311,24 @@
         "Tekenaar":  "Rollin Lucien",
         "NUMMER":  null,
         "Uitgever":  "Dargaud"
+    },
+    {
+        "datum":  "2000-01-01",
+        "TITEL":  "Wyoming Doll",
+        "SOORT":  "VA",
+        "Scenarist":  "Franz",
+        "Tekenaar":  "Franz",
+        "NUMMER":  null,
+        "Uitgever":  "Dargaud"
+    },
+    {
+        "datum":  "2000-01-01",
+        "TITEL":  "Duizend en één problemen (Troll 3)",
+        "SOORT":  "VA",
+        "Scenarist":  "Morvan",
+        "Tekenaar":  "Sfar",
+        "NUMMER":  null,
+        "Uitgever":  "Talent"
     },
     {
         "datum":  "2000-01-01",
@@ -20259,13 +20340,13 @@
         "Uitgever":  null
     },
     {
-        "datum":  "2000-01-01",
-        "TITEL":  "WK : Van 1930 tot 1962",
+        "datum":  "2026-09-23",
+        "TITEL":  "De wasconisch gijzelaar 1(De barberen keizer)",
         "SOORT":  "VA",
-        "Scenarist":  null,
-        "Tekenaar":  null,
+        "Scenarist":  "Bartoll",
+        "Tekenaar":  "Eon",
         "NUMMER":  null,
-        "Uitgever":  null
+        "Uitgever":  "Daedalus"
     },
     {
         "datum":  "2001-05-20",
@@ -20275,24 +20356,6 @@
         "Tekenaar":  "Rosinski Grzergorz",
         "NUMMER":  null,
         "Uitgever":  "Le Lombard"
-    },
-    {
-        "datum":  "2000-01-01",
-        "TITEL":  "Pyrenee",
-        "SOORT":  "VA",
-        "Scenarist":  "Loisel",
-        "Tekenaar":  "Sternis",
-        "NUMMER":  null,
-        "Uitgever":  "Talent"
-    },
-    {
-        "datum":  "2000-01-01",
-        "TITEL":  "Sandy Eastern",
-        "SOORT":  "VA",
-        "Scenarist":  "Franz",
-        "Tekenaar":  "Jarby",
-        "NUMMER":  null,
-        "Uitgever":  "Blanco"
     },
     {
         "datum":  "2001-05-14",
@@ -20314,24 +20377,6 @@
     },
     {
         "datum":  "2000-01-01",
-        "TITEL":  "Roulez jeunesse",
-        "SOORT":  "VA",
-        "Scenarist":  "Van Die Jan - Plijnaar Wilbert",
-        "Tekenaar":  "Van Der Kroft Robert",
-        "NUMMER":  null,
-        "Uitgever":  "Wiroja"
-    },
-    {
-        "datum":  "2000-01-01",
-        "TITEL":  "Tierras Calientes (Tequila Desperados 1)",
-        "SOORT":  "VA",
-        "Scenarist":  "Marazano Richard",
-        "Tekenaar":  "Cassini",
-        "NUMMER":  null,
-        "Uitgever":  "Talent"
-    },
-    {
-        "datum":  "2000-01-01",
         "TITEL":  "Uit liefde voor het vak : deel 1",
         "SOORT":  "VA",
         "Scenarist":  null,
@@ -20347,6 +20392,15 @@
         "Tekenaar":  "Zimmermann",
         "NUMMER":  null,
         "Uitgever":  "Talent"
+    },
+    {
+        "datum":  "2000-01-01",
+        "TITEL":  "Sandy Eastern",
+        "SOORT":  "VA",
+        "Scenarist":  "Franz",
+        "Tekenaar":  "Jarby",
+        "NUMMER":  null,
+        "Uitgever":  "Blanco"
     },
     {
         "datum":  "2007-07-28",
@@ -20826,11 +20880,20 @@
         "Uitgever":  "Talent"
     },
     {
-        "datum":  "2016-12-20",
-        "TITEL":  "Mystery : Calvin Wax",
+        "datum":  "2018-06-26",
+        "TITEL":  "Mystery : Alan smith",
         "SOORT":  "XIII",
-        "Scenarist":  "C. Rouge",
-        "Tekenaar":  "F. Duval",
+        "Scenarist":  "D. Pequeur",
+        "Tekenaar":  "P. Buchet",
+        "NUMMER":  null,
+        "Uitgever":  "Dargaud"
+    },
+    {
+        "datum":  "2018-12-05",
+        "TITEL":  "Mystery : Judith Warner",
+        "SOORT":  "XIII",
+        "Scenarist":  "J.Van Hamme",
+        "Tekenaar":  "O. Grenson",
         "NUMMER":  null,
         "Uitgever":  "Dargaud"
     },
@@ -20840,15 +20903,6 @@
         "SOORT":  "XIII",
         "Scenarist":  "C. Rouge",
         "Tekenaar":  "F. Duval",
-        "NUMMER":  null,
-        "Uitgever":  "Dargaud"
-    },
-    {
-        "datum":  "2018-06-26",
-        "TITEL":  "Mystery : Alan smith",
-        "SOORT":  "XIII",
-        "Scenarist":  "D. Pequeur",
-        "Tekenaar":  "P. Buchet",
         "NUMMER":  null,
         "Uitgever":  "Dargaud"
     },
@@ -20871,20 +20925,20 @@
         "Uitgever":  "Dargaud"
     },
     {
-        "datum":  "2018-12-05",
-        "TITEL":  "Mystery : Judith Warner",
-        "SOORT":  "XIII",
-        "Scenarist":  "J.Van Hamme",
-        "Tekenaar":  "O. Grenson",
-        "NUMMER":  null,
-        "Uitgever":  "Dargaud"
-    },
-    {
         "datum":  "2010-10-30",
         "TITEL":  "Mystery : Little Jones",
         "SOORT":  "XIII",
         "Scenarist":  "Henninot",
         "Tekenaar":  "Yann",
+        "NUMMER":  null,
+        "Uitgever":  "Dargaud"
+    },
+    {
+        "datum":  "2011-12-03",
+        "TITEL":  "Mystery : Kolonel Amos",
+        "SOORT":  "XIII",
+        "Scenarist":  "F. Boucq",
+        "Tekenaar":  "D. Alcante",
         "NUMMER":  null,
         "Uitgever":  "Dargaud"
     },
@@ -20907,11 +20961,11 @@
         "Uitgever":  "Dargaud"
     },
     {
-        "datum":  "2011-12-03",
-        "TITEL":  "Mystery : Kolonel Amos",
+        "datum":  "2016-12-20",
+        "TITEL":  "Mystery : Calvin Wax",
         "SOORT":  "XIII",
-        "Scenarist":  "F. Boucq",
-        "Tekenaar":  "D. Alcante",
+        "Scenarist":  "C. Rouge",
+        "Tekenaar":  "F. Duval",
         "NUMMER":  null,
         "Uitgever":  "Dargaud"
     },

@@ -1,6 +1,6 @@
 {
   "configVersion": 1,
-  "timestamp": 1789917689641,
+  "timestamp": 1795802154554,
   "index": "/strips/index.html",
   "assetGroups": [
     {
@@ -13,7 +13,7 @@
       "urls": [
         "/strips/favicon.ico",
         "/strips/index.html",
-        "/strips/main-ARQO3W3H.js",
+        "/strips/main-3ESFT4Y5.js",
         "/strips/manifest.webmanifest",
         "/strips/styles-OPUTW5UJ.css"
       ],
@@ -61,7 +61,7 @@
     "/strips/assets/data/instructies.json": "332c134e89f7d8c1a2724db74bf1a4e7b623f1fd",
     "/strips/assets/data/recepten.json": "6db875af10c49b8b0bc867fe9dccb84b452ea346",
     "/strips/assets/data/reeks.json": "86e6aae6480f25f5717eca7fe078958f6496d96a",
-    "/strips/assets/data/ssstrips.json": "e13627ad8f00c8b5410c70d6844d46b8a5723747",
+    "/strips/assets/data/ssstrips.json": "7896ed03452ae103f3515e86a7b3ad1f9f54ef82",
     "/strips/favicon.ico": "9c39f434fe1261f68c5e3eefdf734630d99c5670",
     "/strips/icons/icon-128x128.png": "f912963bdc6d5a38d8f1dd0afbaab2ce8d657acb",
     "/strips/icons/icon-144x144.png": "b155fd5f2fd5d2ea7760721063003c4cd95fd783",
@@ -71,8 +71,8 @@
     "/strips/icons/icon-512x512.png": "1de182f76f7329dfa8f9fcdd1fdcdd695bea6a99",
     "/strips/icons/icon-72x72.png": "aa88a6096bd973be7f6d7a5489bfa6bc2463f8c4",
     "/strips/icons/icon-96x96.png": "7fb8f59c30ce2ff12c700321a0b39e14b3dc8f95",
-    "/strips/index.html": "e1e442ae77e1f47ddb086c2e04e39bc7cfcc85a9",
-    "/strips/main-ARQO3W3H.js": "5cc6b7c7da03d469aa7907f24ddc142d5d61e595",
+    "/strips/index.html": "6686d83e090c036b876e35d069e8d98e6ee6ca41",
+    "/strips/main-3ESFT4Y5.js": "717814ffabacd65235af1c0e912e354f7c925970",
     "/strips/manifest.webmanifest": "359b4ef06f4c692ae07e59d873afef381e5e947e",
     "/strips/styles-OPUTW5UJ.css": "0918ee8e18cf383756264e2ddad6eea59484ea1f"
   },
